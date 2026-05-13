@@ -1,0 +1,36 @@
+{
+  "subject": 2,
+  "n_channels": 22,
+  "n_bands": 3,
+  "n_edges": 51,
+  "n_triangles": 30,
+  "k_neighbors": 4,
+  "lambda_geometry": 0.5,
+  "graph_method": "hybrid_topk",
+  "chain_condition_max_abs": 0.0,
+  "L1_symmetry_error": 0.0,
+  "eigenvalue_min": 0.0,
+  "eigenvalue_max": 9.269596154119476,
+  "n_zero_eigenvalues": 4,
+  "subspace_dims": {
+    "exact": 21,
+    "coexact": 26,
+    "harmonic": 4
+  },
+  "subspace_orthogonality": {
+    "exact_coexact": 3.882594640854822e-16,
+    "exact_harm": 4.85722573273506e-16,
+    "coexact_harm": 4.319778207634816e-16
+  },
+  "energy_validation": {
+    "gradient_avg_exact": 0.9999999987414893,
+    "gradient_avg_coexact": 1.0403320430720916e-31,
+    "gradient_avg_harmonic": 4.8017119603230087e-32,
+    "sinphase_avg_exact": 0.5120838421887483,
+    "sinphase_avg_coexact": 0.25687881603557683,
+    "sinphase_avg_harmonic": 0.23103733219653833,
+    "dwpli_avg_exact": 0.4848364581741985,
+    "dwpli_avg_coexact": 0.2881722505932867,
+    "dwpli_avg_harmonic": 0.22699129074988114
+  }
+}

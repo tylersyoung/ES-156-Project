@@ -1,0 +1,16 @@
+comparison,condition,mean_difference,median_difference,test_name,p_value
+Node + Compact Hodge k=16 (dWPLI) + SVM vs Node BP,clean,-0.003858024691358023,0.0,Wilcoxon,0.859375
+Node + Compact Hodge k=8 (dWPLI) + SVM vs Node BP,clean,-0.010030864197530853,0.01388888888888884,Wilcoxon,0.671875
+Node + Gradient edge + SVM vs Node BP,clean,-0.001543209876543192,-0.00694444444444442,Wilcoxon,0.546875
+Node + Graph spectral + SVM vs Node BP,clean,0.005401234567901215,0.0,Wilcoxon,0.609375
+Node + Hodge energy (dWPLI) + SVM vs Node BP,clean,0.013888888888888888,0.00694444444444442,Wilcoxon,0.4375
+Node + Phase edge (dWPLI) + SVM vs Node BP,clean,-0.0015432098765432538,-0.01388888888888895,Wilcoxon,0.88671875
+Node + Phase edge (sin) + SVM vs Node BP,clean,-0.021604938271604937,-0.01388888888888895,Wilcoxon,0.1484375
+Compact Hodge k=8 (dWPLI) + SVM vs Node BP,SNR=-10,-0.007561728395061739,0.009722222222222188,Wilcoxon,0.30078125
+Full Hodge phase (dWPLI) + SVM vs Node BP,SNR=-10,-0.022762345679012325,0.023611111111111027,Wilcoxon,0.62890625
+Gradient edge-flow + SVM vs Node BP,SNR=-10,0.06033950617283953,0.054166666666666696,Wilcoxon,0.01953125
+Graph spectral + SVM vs Node BP,SNR=-10,0.013425925925925952,0.011111111111111072,Wilcoxon,0.25
+Node + Compact Hodge k=8 (dWPLI) + SVM vs Node BP,SNR=-10,-0.01936728395061728,-0.00347222222222221,Wilcoxon,0.296875
+Node + Hodge energy (dWPLI) + SVM vs Node BP,SNR=-10,-0.01296296296296293,0.002777777777777879,Wilcoxon,1.0
+Phase edge-flow (dWPLI) + SVM vs Node BP,SNR=-10,-0.0030864197530864087,0.028472222222222232,Wilcoxon,0.30078125
+Phase edge-flow (sin) + SVM vs Node BP,SNR=-10,-0.019367283950617264,0.01736111111111116,Wilcoxon,0.203125
